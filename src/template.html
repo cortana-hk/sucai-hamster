@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="{{htmlLang}}" dir="{{dir}}" data-lang="{{langKey}}">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.google.com https://*.gstatic.com; style-src 'self' 'unsafe-inline' https://*.googlesyndication.com; img-src * data: blob:; media-src * blob:; connect-src *; frame-src https://*.googlesyndication.com https://*.doubleclick.net https://googleads.g.doubleclick.net; object-src 'none'; base-uri 'self'" />
+  <title>{{title}}</title>
+  <meta name="description" content="{{description}}" />
+  <link rel="canonical" href="{{canonical}}" />
+  {{hreflangs}}
+  <meta name="google-adsense-account" content="{{adsenseClient}}" />
+  {{adsenseHeadScript}}
+  <link rel="icon" type="image/png" href="{{assetPrefix}}assets/avatar.png" />
+  <link rel="stylesheet" href="{{assetPrefix}}styles.css" />
+  {{langRedirectScript}}
+</head>
+<body>
+  <div class="page">
+    <header class="topbar">
+      <a class="brand" href="{{homeHref}}">
+        <img class="brand-avatar" src="{{assetPrefix}}assets/avatar.png" alt="{{brandName}}" width="44" height="44" />
+        <span class="brand-name">{{brandName}}</span>
+      </a>
+      <nav class="topnav" aria-label="Navigation">
+        <a href="#how">{{navHow}}</a>
+        <a href="#faq">{{navFaq}}</a>
+        <a href="#privacy">{{navPrivacy}}</a>
+      </nav>
+      <div class="lang-wrap">
+        <label class="sr-only" for="lang-switcher">{{langLabel}}</label>
+        <select id="lang-switcher" class="lang-select">
+          {{langOptions}}
+        </select>
+      </div>
+    </header>
+
+    <section class="hero">
+      <img class="hero-avatar" src="{{assetPrefix}}assets/avatar.png" alt="" width="88" height="88" />
+      <div>
+        <h1>{{brandName}}</h1>
+        <p>{{brandTagline}}</p>
+      </div>
+    </section>
+
+    <main>
+      <section class="card">
+        <form id="parse-form">
+          <label class="field-label" for="url-input">{{toolLabel}}</label>
+          <textarea id="url-input" rows="3" placeholder="{{toolPlaceholder}}"></textarea>
+          <div class="form-actions">
+            <button type="button" class="btn-ghost" id="paste-btn">{{pasteBtn}}</button>
+            <button type="submit" class="btn-primary" id="parse-btn">{{parseBtn}}</button>
+          </div>
+        </form>
+        <p class="status-line" id="form-status" role="status"></p>
+
+      </section>
+
+      <div class="ad-slot" data-slot="top"></div>
+
+      <section id="result-section" class="result-section" hidden aria-live="polite"></section>
+
+      <section class="card" id="history-card" hidden>
+        <div class="section-head">
+          <h2>{{historyTitle}}</h2>
+          <button type="button" class="btn-ghost btn-sm" id="clear-history">{{clearHistory}}</button>
+        </div>
+        <ul class="history-list" id="history-list"></ul>
+      </section>
+
+      <div class="ad-slot" data-slot="bottom"></div>
+
+      <section class="content-section" id="how">
+        <h2>{{howTitle}}</h2>
+        <div class="steps-grid">
+          <article class="info-card">
+            <h3>{{step1Title}}</h3>
+            <p>{{step1Desc}}</p>
+          </article>
+          <article class="info-card">
+            <h3>{{step2Title}}</h3>
+            <p>{{step2Desc}}</p>
+          </article>
+          <article class="info-card">
+            <h3>{{step3Title}}</h3>
+            <p>{{step3Desc}}</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <h2>{{featuresTitle}}</h2>
+        <div class="features-grid">
+          <article class="info-card">
+            <h3>{{feat1Title}}</h3>
+            <p>{{feat1Desc}}</p>
+          </article>
+          <article class="info-card">
+            <h3>{{feat2Title}}</h3>
+            <p>{{feat2Desc}}</p>
+          </article>
+          <article class="info-card">
+            <h3>{{feat3Title}}</h3>
+            <p>{{feat3Desc}}</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section" id="faq">
+        <h2>{{faqTitle}}</h2>
+        <div class="faq-list">
+          <article class="faq-item">
+            <h3>{{faq1Q}}</h3>
+            <p>{{faq1A}}</p>
+          </article>
+          <article class="faq-item">
+            <h3>{{faq2Q}}</h3>
+            <p>{{faq2A}}</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section privacy-box" id="privacy">
+        <h2>{{privacyTitle}}</h2>
+        <p>{{privacyP1}}</p>
+        <p>{{privacyP2}}</p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>{{footerNote}}</p>
+      <nav class="footer-langs" aria-label="{{langLabel}}">
+        {{footerLangs}}
+      </nav>
+    </footer>
+  </div>
+  <script type="module" src="{{assetPrefix}}app.js"></script>
+</body>
+</html>

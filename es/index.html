@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="es" dir="ltr" data-lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.google.com https://*.gstatic.com; style-src 'self' 'unsafe-inline' https://*.googlesyndication.com; img-src * data: blob:; media-src * blob:; connect-src *; frame-src https://*.googlesyndication.com https://*.doubleclick.net https://googleads.g.doubleclick.net; object-src 'none'; base-uri 'self'" />
+  <title>Hámster Multimedia – Descarga fotos, videos y textos de rednote gratis</title>
+  <meta name="description" content="Convierte cualquier enlace de rednote en fotos en alta calidad, videos, textos y comentarios listos para guardar. Funciona en tu navegador, sin registro y gratis." />
+  <link rel="canonical" href="https://hamster.maxshare.co.uk/es/" />
+  <link rel="alternate" hreflang="en" href="https://hamster.maxshare.co.uk/" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://hamster.maxshare.co.uk/zh-hans/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://hamster.maxshare.co.uk/zh-hant/" />
+  <link rel="alternate" hreflang="ru" href="https://hamster.maxshare.co.uk/ru/" />
+  <link rel="alternate" hreflang="ja" href="https://hamster.maxshare.co.uk/ja/" />
+  <link rel="alternate" hreflang="es" href="https://hamster.maxshare.co.uk/es/" />
+  <link rel="alternate" hreflang="x-default" href="https://hamster.maxshare.co.uk/" />
+  <meta name="google-adsense-account" content="ca-pub-5828310664169234" />
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5828310664169234" crossorigin="anonymous"></script>
+  <link rel="icon" type="image/png" href="../assets/avatar.png" />
+  <link rel="stylesheet" href="../styles.css" />
+  
+</head>
+<body>
+  <div class="page">
+    <header class="topbar">
+      <a class="brand" href="../">
+        <img class="brand-avatar" src="../assets/avatar.png" alt="Hámster Multimedia" width="44" height="44" />
+        <span class="brand-name">Hámster Multimedia</span>
+      </a>
+      <nav class="topnav" aria-label="Navigation">
+        <a href="#how">Cómo funciona</a>
+        <a href="#faq">Dudas</a>
+        <a href="#privacy">Privacidad</a>
+      </nav>
+      <div class="lang-wrap">
+        <label class="sr-only" for="lang-switcher">Idioma</label>
+        <select id="lang-switcher" class="lang-select">
+          <option value="../" lang="en">English</option>
+          <option value="../zh-hans/" lang="zh-Hans">简体中文</option>
+          <option value="../zh-hant/" lang="zh-Hant">繁體中文</option>
+          <option value="../ru/" lang="ru">Русский</option>
+          <option value="../ja/" lang="ja">日本語</option>
+          <option value="../es/" lang="es" selected>Español</option>
+        </select>
+      </div>
+    </header>
+
+    <section class="hero">
+      <img class="hero-avatar" src="../assets/avatar.png" alt="" width="88" height="88" />
+      <div>
+        <h1>Hámster Multimedia</h1>
+        <p>Pega un enlace de rednote y llévate las fotos, el video, el texto y los comentarios.</p>
+      </div>
+    </section>
+
+    <main>
+      <section class="card">
+        <form id="parse-form">
+          <label class="field-label" for="url-input">Pega tu enlace aquí</label>
+          <textarea id="url-input" rows="3" placeholder="Ej.: https://www.rednote.com/explore/... o https://www.instagram.com/p/..."></textarea>
+          <div class="form-actions">
+            <button type="button" class="btn-ghost" id="paste-btn">Pegar del portapapeles</button>
+            <button type="submit" class="btn-primary" id="parse-btn">Sacar los materiales</button>
+          </div>
+        </form>
+        <p class="status-line" id="form-status" role="status"></p>
+
+      </section>
+
+      <div class="ad-slot" data-slot="top"></div>
+
+      <section id="result-section" class="result-section" hidden aria-live="polite"></section>
+
+      <section class="card" id="history-card" hidden>
+        <div class="section-head">
+          <h2>Guardado hace poco</h2>
+          <button type="button" class="btn-ghost btn-sm" id="clear-history">Vaciar</button>
+        </div>
+        <ul class="history-list" id="history-list"></ul>
+      </section>
+
+      <div class="ad-slot" data-slot="bottom"></div>
+
+      <section class="content-section" id="how">
+        <h2>Del enlace a tu galería en tres pasos</h2>
+        <div class="steps-grid">
+          <article class="info-card">
+            <h3>1. Copia el enlace</h3>
+            <p>Abre la publicación en rednote, toca «Compartir» y elige «Copiar enlace».</p>
+          </article>
+          <article class="info-card">
+            <h3>2. Pégalo arriba</h3>
+            <p>Pega el enlace en el cuadro y pulsa «Sacar los materiales». Leemos los datos públicos de la página directamente en tu navegador.</p>
+          </article>
+          <article class="info-card">
+            <h3>3. Quédate con lo que te guste</h3>
+            <p>Guarda fotos sueltas o todas a la vez, descarga el video, copia el texto o llévate los comentarios en un archivo de texto.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <h2>Mucho más que un descargador de fotos</h2>
+        <div class="features-grid">
+          <article class="info-card">
+            <h3>Fotos nítidas a tamaño original</h3>
+            <p>Traemos los archivos originales, no vistas previas borrosas: ideales para tableros de inspiración y referencias de diseño.</p>
+          </article>
+          <article class="info-card">
+            <h3>Video y texto a la vez</h3>
+            <p>Mira o guarda el video, y copia el título, la descripción y los hashtags sin tener que reescribir nada.</p>
+          </article>
+          <article class="info-card">
+            <h3>Comentarios que vale la pena guardar</h3>
+            <p>Lee las respuestas y los comentarios con fotos, y exporta todo el hilo a .txt para analizar tendencias.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section" id="faq">
+        <h2>Bueno saberlo</h2>
+        <div class="faq-list">
+          <article class="faq-item">
+            <h3>¿Cuesta algo?</h3>
+            <p>No, Hámster Multimedia es gratis. Una vez obtenida la página pública, todo el análisis y la creación de archivos ocurre en tu propio dispositivo.</p>
+          </article>
+          <article class="faq-item">
+            <h3>¿Cómo guardo fotos y videos en el móvil?</h3>
+            <p>Toca «Guardar» en una foto o «Guardar video» para descargarlo a tu dispositivo. Si un video pesado tarda demasiado, lo abrimos en una pestaña nueva para que lo guardes manteniendo pulsado.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section privacy-box" id="privacy">
+        <h2>Tu privacidad y los derechos de los creadores</h2>
+        <p>Sin cuentas ni bases de datos: no te pedimos iniciar sesión ni guardamos tus enlaces o datos personales en un servidor. La lista de «Guardado hace poco» vive solo en tu navegador y desaparece cuando la borras.</p>
+        <p>Hecho para inspirarte, no para republicar: todo lo que descargas pertenece a su creador original. Usa Hámster Multimedia para consulta personal y lectura sin conexión, y pide permiso y cita la fuente antes de reutilizar el trabajo de otros.</p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Creado para tu inspiración personal. Respeta siempre a los autores originales.</p>
+      <nav class="footer-langs" aria-label="Idioma">
+        <a href="../" hreflang="en" lang="en">English</a> · <a href="../zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="../zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a> · <a href="../ru/" hreflang="ru" lang="ru">Русский</a> · <a href="../ja/" hreflang="ja" lang="ja">日本語</a> · <a href="../es/" hreflang="es" lang="es" aria-current="page">Español</a>
+      </nav>
+    </footer>
+  </div>
+  <script type="module" src="../app.js"></script>
+</body>
+</html>

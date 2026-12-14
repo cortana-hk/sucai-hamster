@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.google.com https://*.gstatic.com; style-src 'self' 'unsafe-inline' https://*.googlesyndication.com; img-src * data: blob:; media-src * blob:; connect-src *; frame-src https://*.googlesyndication.com https://*.doubleclick.net https://googleads.g.doubleclick.net; object-src 'none'; base-uri 'self'" />
+  <title>Media Hamster – Download rednote Photos, Videos &amp; Captions Free</title>
+  <meta name="description" content="Turn any rednote link into downloadable photos, videos, captions and comments. Runs right in your browser—no sign-up, no watermark app, no cost." />
+  <link rel="canonical" href="https://hamster.maxshare.co.uk/" />
+  <link rel="alternate" hreflang="en" href="https://hamster.maxshare.co.uk/" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://hamster.maxshare.co.uk/zh-hans/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://hamster.maxshare.co.uk/zh-hant/" />
+  <link rel="alternate" hreflang="ru" href="https://hamster.maxshare.co.uk/ru/" />
+  <link rel="alternate" hreflang="ja" href="https://hamster.maxshare.co.uk/ja/" />
+  <link rel="alternate" hreflang="es" href="https://hamster.maxshare.co.uk/es/" />
+  <link rel="alternate" hreflang="x-default" href="https://hamster.maxshare.co.uk/" />
+  <meta name="google-adsense-account" content="ca-pub-5828310664169234" />
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5828310664169234" crossorigin="anonymous"></script>
+  <link rel="icon" type="image/png" href="./assets/avatar.png" />
+  <link rel="stylesheet" href="./styles.css" />
+  <script src="./lang-redirect.js"></script>
+</head>
+<body>
+  <div class="page">
+    <header class="topbar">
+      <a class="brand" href="./">
+        <img class="brand-avatar" src="./assets/avatar.png" alt="Media Hamster" width="44" height="44" />
+        <span class="brand-name">Media Hamster</span>
+      </a>
+      <nav class="topnav" aria-label="Navigation">
+        <a href="#how">How it works</a>
+        <a href="#faq">FAQ</a>
+        <a href="#privacy">Privacy</a>
+      </nav>
+      <div class="lang-wrap">
+        <label class="sr-only" for="lang-switcher">Language</label>
+        <select id="lang-switcher" class="lang-select">
+          <option value="./" lang="en" selected>English</option>
+          <option value="./zh-hans/" lang="zh-Hans">简体中文</option>
+          <option value="./zh-hant/" lang="zh-Hant">繁體中文</option>
+          <option value="./ru/" lang="ru">Русский</option>
+          <option value="./ja/" lang="ja">日本語</option>
+          <option value="./es/" lang="es">Español</option>
+        </select>
+      </div>
+    </header>
+
+    <section class="hero">
+      <img class="hero-avatar" src="./assets/avatar.png" alt="" width="88" height="88" />
+      <div>
+        <h1>Media Hamster</h1>
+        <p>Drop in a rednote link. Walk away with the photos, video, caption and comments.</p>
+      </div>
+    </section>
+
+    <main>
+      <section class="card">
+        <form id="parse-form">
+          <label class="field-label" for="url-input">Paste your link here</label>
+          <textarea id="url-input" rows="3" placeholder="e.g. https://www.rednote.com/explore/... or https://www.instagram.com/p/..."></textarea>
+          <div class="form-actions">
+            <button type="button" class="btn-ghost" id="paste-btn">Paste from clipboard</button>
+            <button type="submit" class="btn-primary" id="parse-btn">Grab the good stuff</button>
+          </div>
+        </form>
+        <p class="status-line" id="form-status" role="status"></p>
+
+      </section>
+
+      <div class="ad-slot" data-slot="top"></div>
+
+      <section id="result-section" class="result-section" hidden aria-live="polite"></section>
+
+      <section class="card" id="history-card" hidden>
+        <div class="section-head">
+          <h2>Recently grabbed</h2>
+          <button type="button" class="btn-ghost btn-sm" id="clear-history">Clear list</button>
+        </div>
+        <ul class="history-list" id="history-list"></ul>
+      </section>
+
+      <div class="ad-slot" data-slot="bottom"></div>
+
+      <section class="content-section" id="how">
+        <h2>From link to camera roll in three steps</h2>
+        <div class="steps-grid">
+          <article class="info-card">
+            <h3>1. Copy the link</h3>
+            <p>Open the post in rednote, tap Share, and choose “Copy link”.</p>
+          </article>
+          <article class="info-card">
+            <h3>2. Drop it in above</h3>
+            <p>Paste the link here and hit “Grab the good stuff”. We read the public page data right in your browser.</p>
+          </article>
+          <article class="info-card">
+            <h3>3. Keep what you love</h3>
+            <p>Save single or full-size photos, download the video, copy the caption, or take the comment thread with you as a text file.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <h2>More than just a photo saver</h2>
+        <div class="features-grid">
+          <article class="info-card">
+            <h3>Crisp, full-size photos</h3>
+            <p>We pull the original image files, not blurry previews—perfect for mood boards and design references.</p>
+          </article>
+          <article class="info-card">
+            <h3>Video &amp; text together</h3>
+            <p>Watch or save the video, and copy the title, body text and hashtags without retyping a word.</p>
+          </article>
+          <article class="info-card">
+            <h3>Comments worth keeping</h3>
+            <p>Catch up on replies and photo comments, then export the whole thread to .txt for trend research.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section" id="faq">
+        <h2>Good to know</h2>
+        <div class="faq-list">
+          <article class="faq-item">
+            <h3>Does this cost anything?</h3>
+            <p>Nope. Media Hamster is free to use. Once our helper fetches the public page, all parsing and file creation happen right on your own device.</p>
+          </article>
+          <article class="faq-item">
+            <h3>How do I save photos and videos on my phone?</h3>
+            <p>Tap “Save” on a photo or “Save video” to download it straight to your device. If a big video takes a while, we’ll open it in a new tab so you can press and hold to save it.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section privacy-box" id="privacy">
+        <h2>Your privacy &amp; creators’ rights</h2>
+        <p>No accounts, no tracking database: we never ask you to log in, and we don’t store your links or personal info on a server. Your “Recently grabbed” list lives only in your browser and disappears whenever you clear it.</p>
+        <p>Made for inspiration, not reposting: everything you download belongs to its original creator. Please use Media Hamster for personal reference, offline reading and mood boards—always credit creators and ask permission before reusing their work.</p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Crafted for personal inspiration. Always respect the original creators.</p>
+      <nav class="footer-langs" aria-label="Language">
+        <a href="./" hreflang="en" lang="en" aria-current="page">English</a> · <a href="./zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="./zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a> · <a href="./ru/" hreflang="ru" lang="ru">Русский</a> · <a href="./ja/" hreflang="ja" lang="ja">日本語</a> · <a href="./es/" hreflang="es" lang="es">Español</a>
+      </nav>
+    </footer>
+  </div>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

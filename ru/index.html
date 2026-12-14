@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="ru" dir="ltr" data-lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.google.com https://*.gstatic.com; style-src 'self' 'unsafe-inline' https://*.googlesyndication.com; img-src * data: blob:; media-src * blob:; connect-src *; frame-src https://*.googlesyndication.com https://*.doubleclick.net https://googleads.g.doubleclick.net; object-src 'none'; base-uri 'self'" />
+  <title>Хомяк Сборщик – скачать фото, видео и текст из rednote бесплатно</title>
+  <meta name="description" content="Вставьте ссылку на rednote и сохраните фото в оригинальном качестве, видео, описание и комментарии. Работает прямо в браузере, без регистрации." />
+  <link rel="canonical" href="https://hamster.maxshare.co.uk/ru/" />
+  <link rel="alternate" hreflang="en" href="https://hamster.maxshare.co.uk/" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://hamster.maxshare.co.uk/zh-hans/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://hamster.maxshare.co.uk/zh-hant/" />
+  <link rel="alternate" hreflang="ru" href="https://hamster.maxshare.co.uk/ru/" />
+  <link rel="alternate" hreflang="ja" href="https://hamster.maxshare.co.uk/ja/" />
+  <link rel="alternate" hreflang="es" href="https://hamster.maxshare.co.uk/es/" />
+  <link rel="alternate" hreflang="x-default" href="https://hamster.maxshare.co.uk/" />
+  <meta name="google-adsense-account" content="ca-pub-5828310664169234" />
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5828310664169234" crossorigin="anonymous"></script>
+  <link rel="icon" type="image/png" href="../assets/avatar.png" />
+  <link rel="stylesheet" href="../styles.css" />
+  
+</head>
+<body>
+  <div class="page">
+    <header class="topbar">
+      <a class="brand" href="../">
+        <img class="brand-avatar" src="../assets/avatar.png" alt="Хомяк Сборщик" width="44" height="44" />
+        <span class="brand-name">Хомяк Сборщик</span>
+      </a>
+      <nav class="topnav" aria-label="Navigation">
+        <a href="#how">Как это работает</a>
+        <a href="#faq">Вопросы</a>
+        <a href="#privacy">Приватность</a>
+      </nav>
+      <div class="lang-wrap">
+        <label class="sr-only" for="lang-switcher">Язык</label>
+        <select id="lang-switcher" class="lang-select">
+          <option value="../" lang="en">English</option>
+          <option value="../zh-hans/" lang="zh-Hans">简体中文</option>
+          <option value="../zh-hant/" lang="zh-Hant">繁體中文</option>
+          <option value="../ru/" lang="ru" selected>Русский</option>
+          <option value="../ja/" lang="ja">日本語</option>
+          <option value="../es/" lang="es">Español</option>
+        </select>
+      </div>
+    </header>
+
+    <section class="hero">
+      <img class="hero-avatar" src="../assets/avatar.png" alt="" width="88" height="88" />
+      <div>
+        <h1>Хомяк Сборщик</h1>
+        <p>Вставьте ссылку на rednote — заберите фото, видео, описание и комментарии.</p>
+      </div>
+    </section>
+
+    <main>
+      <section class="card">
+        <form id="parse-form">
+          <label class="field-label" for="url-input">Вставьте ссылку сюда</label>
+          <textarea id="url-input" rows="3" placeholder="Например: https://www.rednote.com/explore/... или https://www.instagram.com/p/..."></textarea>
+          <div class="form-actions">
+            <button type="button" class="btn-ghost" id="paste-btn">Вставить из буфера</button>
+            <button type="submit" class="btn-primary" id="parse-btn">Собрать материалы</button>
+          </div>
+        </form>
+        <p class="status-line" id="form-status" role="status"></p>
+
+      </section>
+
+      <div class="ad-slot" data-slot="top"></div>
+
+      <section id="result-section" class="result-section" hidden aria-live="polite"></section>
+
+      <section class="card" id="history-card" hidden>
+        <div class="section-head">
+          <h2>Вы недавно сохраняли</h2>
+          <button type="button" class="btn-ghost btn-sm" id="clear-history">Очистить</button>
+        </div>
+        <ul class="history-list" id="history-list"></ul>
+      </section>
+
+      <div class="ad-slot" data-slot="bottom"></div>
+
+      <section class="content-section" id="how">
+        <h2>Три шага от ссылки до галереи</h2>
+        <div class="steps-grid">
+          <article class="info-card">
+            <h3>1. Скопируйте ссылку</h3>
+            <p>Откройте публикацию в rednote, нажмите «Поделиться» и выберите «Копировать ссылку».</p>
+          </article>
+          <article class="info-card">
+            <h3>2. Вставьте её выше</h3>
+            <p>Вставьте ссылку в поле и нажмите «Собрать материалы». Мы разбираем открытые данные страницы прямо в вашем браузере.</p>
+          </article>
+          <article class="info-card">
+            <h3>3. Заберите что понравилось</h3>
+            <p>Сохраняйте фото по одному или все сразу, скачивайте видео, копируйте описание или забирайте комментарии текстовым файлом.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <h2>Больше, чем просто загрузчик фото</h2>
+        <div class="features-grid">
+          <article class="info-card">
+            <h3>Чёткие фото в оригинале</h3>
+            <p>Мы достаём исходные файлы, а не размытые превью — для референсов, подборок и вдохновения.</p>
+          </article>
+          <article class="info-card">
+            <h3>Видео и текст вместе</h3>
+            <p>Смотрите и сохраняйте видео, а заголовок, описание и хештеги копируйте одним нажатием.</p>
+          </article>
+          <article class="info-card">
+            <h3>Комментарии под рукой</h3>
+            <p>Читайте ответы и смотрите фото в комментариях, а всю ветку сохраняйте в .txt для анализа трендов.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section" id="faq">
+        <h2>Полезно знать</h2>
+        <div class="faq-list">
+          <article class="faq-item">
+            <h3>Это платно?</h3>
+            <p>Нет, пользоваться можно бесплатно. После загрузки открытой страницы вся обработка и создание файлов происходят на вашем устройстве.</p>
+          </article>
+          <article class="faq-item">
+            <h3>Как сохранить фото и видео на телефон?</h3>
+            <p>Нажмите «Сохранить» на фото или «Сохранить видео» — файл попадёт в загрузки. Если большое видео загружается долго, мы откроем его в новой вкладке, где можно нажать и удерживать для сохранения.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section privacy-box" id="privacy">
+        <h2>Ваша приватность и права авторов</h2>
+        <p>Без аккаунтов и баз данных: мы не просим войти в систему и не храним ваши ссылки или личные данные на сервере. Список «Вы недавно сохраняли» живёт только в вашем браузере и стирается одним нажатием.</p>
+        <p>Для вдохновения, а не для перезалива: всё, что вы скачиваете, принадлежит авторам. Используйте Хомяка Сборщика для личных подборок и офлайн-чтения, а перед публикацией чужой работы спрашивайте разрешение и указывайте источник.</p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Сделано для личного вдохновения. Уважайте труд авторов.</p>
+      <nav class="footer-langs" aria-label="Язык">
+        <a href="../" hreflang="en" lang="en">English</a> · <a href="../zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="../zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a> · <a href="../ru/" hreflang="ru" lang="ru" aria-current="page">Русский</a> · <a href="../ja/" hreflang="ja" lang="ja">日本語</a> · <a href="../es/" hreflang="es" lang="es">Español</a>
+      </nav>
+    </footer>
+  </div>
+  <script type="module" src="../app.js"></script>
+</body>
+</html>

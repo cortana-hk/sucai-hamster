@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="ja" dir="ltr" data-lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.google.com https://*.gstatic.com; style-src 'self' 'unsafe-inline' https://*.googlesyndication.com; img-src * data: blob:; media-src * blob:; connect-src *; frame-src https://*.googlesyndication.com https://*.doubleclick.net https://googleads.g.doubleclick.net; object-src 'none'; base-uri 'self'" />
+  <title>素材ハムスター – rednoteの画像・動画・テキストを無料で保存</title>
+  <meta name="description" content="rednoteのリンクを貼るだけで、高画質な画像、動画、キャプション、コメントをまとめて保存。ブラウザ上で完結するので、登録もインストールも不要です。" />
+  <link rel="canonical" href="https://hamster.maxshare.co.uk/ja/" />
+  <link rel="alternate" hreflang="en" href="https://hamster.maxshare.co.uk/" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://hamster.maxshare.co.uk/zh-hans/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://hamster.maxshare.co.uk/zh-hant/" />
+  <link rel="alternate" hreflang="ru" href="https://hamster.maxshare.co.uk/ru/" />
+  <link rel="alternate" hreflang="ja" href="https://hamster.maxshare.co.uk/ja/" />
+  <link rel="alternate" hreflang="es" href="https://hamster.maxshare.co.uk/es/" />
+  <link rel="alternate" hreflang="x-default" href="https://hamster.maxshare.co.uk/" />
+  <meta name="google-adsense-account" content="ca-pub-5828310664169234" />
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5828310664169234" crossorigin="anonymous"></script>
+  <link rel="icon" type="image/png" href="../assets/avatar.png" />
+  <link rel="stylesheet" href="../styles.css" />
+  
+</head>
+<body>
+  <div class="page">
+    <header class="topbar">
+      <a class="brand" href="../">
+        <img class="brand-avatar" src="../assets/avatar.png" alt="素材ハムスター" width="44" height="44" />
+        <span class="brand-name">素材ハムスター</span>
+      </a>
+      <nav class="topnav" aria-label="Navigation">
+        <a href="#how">使い方</a>
+        <a href="#faq">よくある質問</a>
+        <a href="#privacy">プライバシー</a>
+      </nav>
+      <div class="lang-wrap">
+        <label class="sr-only" for="lang-switcher">言語</label>
+        <select id="lang-switcher" class="lang-select">
+          <option value="../" lang="en">English</option>
+          <option value="../zh-hans/" lang="zh-Hans">简体中文</option>
+          <option value="../zh-hant/" lang="zh-Hant">繁體中文</option>
+          <option value="../ru/" lang="ru">Русский</option>
+          <option value="../ja/" lang="ja" selected>日本語</option>
+          <option value="../es/" lang="es">Español</option>
+        </select>
+      </div>
+    </header>
+
+    <section class="hero">
+      <img class="hero-avatar" src="../assets/avatar.png" alt="" width="88" height="88" />
+      <div>
+        <h1>素材ハムスター</h1>
+        <p>rednoteのリンクを貼るだけ。画像も動画も文章もコメントも、まとめてポケットへ。</p>
+      </div>
+    </section>
+
+    <main>
+      <section class="card">
+        <form id="parse-form">
+          <label class="field-label" for="url-input">ここにリンクを貼り付け</label>
+          <textarea id="url-input" rows="3" placeholder="例: https://www.rednote.com/explore/... または https://www.instagram.com/p/..."></textarea>
+          <div class="form-actions">
+            <button type="button" class="btn-ghost" id="paste-btn">クリップボードから貼る</button>
+            <button type="submit" class="btn-primary" id="parse-btn">素材を集める</button>
+          </div>
+        </form>
+        <p class="status-line" id="form-status" role="status"></p>
+
+      </section>
+
+      <div class="ad-slot" data-slot="top"></div>
+
+      <section id="result-section" class="result-section" hidden aria-live="polite"></section>
+
+      <section class="card" id="history-card" hidden>
+        <div class="section-head">
+          <h2>最近集めた素材</h2>
+          <button type="button" class="btn-ghost btn-sm" id="clear-history">クリア</button>
+        </div>
+        <ul class="history-list" id="history-list"></ul>
+      </section>
+
+      <div class="ad-slot" data-slot="bottom"></div>
+
+      <section class="content-section" id="how">
+        <h2>リンクからアルバムまで、たった3ステップ</h2>
+        <div class="steps-grid">
+          <article class="info-card">
+            <h3>1. リンクをコピー</h3>
+            <p>rednote で投稿を開き、「共有」から「リンクをコピー」を選びます。</p>
+          </article>
+          <article class="info-card">
+            <h3>2. 上の欄に貼り付け</h3>
+            <p>リンクを貼って「素材を集める」を押します。公開ページの解析はすべてお使いのブラウザ内で行われます。</p>
+          </article>
+          <article class="info-card">
+            <h3>3. 欲しいものを保存</h3>
+            <p>画像は1枚ずつでも一括でも保存可能。動画の保存、文章のコピー、コメント欄のテキスト書き出しも思いのままです。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <h2>画像保存以上の、インスピレーション収集ツール</h2>
+        <div class="features-grid">
+          <article class="info-card">
+            <h3>ボケないオリジナル画質</h3>
+            <p>粗いサムネイルではなく元の画像ファイルを取得するので、参考資料やムードボード作りに最適です。</p>
+          </article>
+          <article class="info-card">
+            <h3>動画とテキストをまとめて</h3>
+            <p>動画は再生も保存もでき、タイトル・本文・ハッシュタグはワンタップでコピーできます。</p>
+          </article>
+          <article class="info-card">
+            <h3>コメント欄もまるごと</h3>
+            <p>返信や画像付きコメントも確認でき、スレッド全体を .txt に書き出して流行の分析に使えます。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section" id="faq">
+        <h2>知っておきたいこと</h2>
+        <div class="faq-list">
+          <article class="faq-item">
+            <h3>料金はかかりますか？</h3>
+            <p>いいえ、無料で使えます。公開ページの取得後は、解析もファイル生成もすべてお使いの端末上で自動的に行われます。</p>
+          </article>
+          <article class="faq-item">
+            <h3>スマホで画像や動画をアルバムに保存するには？</h3>
+            <p>画像の「保存」や「動画を保存」を押せばダウンロードされます。大きな動画で時間がかかる場合は新しいタブで開くので、画面を長押しして保存してください。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section privacy-box" id="privacy">
+        <h2>あなたのプライバシーと、制作者の権利</h2>
+        <p>アカウント不要、データ収集なし：ログインは求めず、リンクや個人情報をサーバーに保存することもありません。「最近集めた素材」はブラウザの中だけに残り、いつでも消去できます。</p>
+        <p>転載ではなく、インスピレーションのために：ダウンロードした素材の権利はすべて原作者にあります。個人の参考やオフライン閲覧にとどめ、作品を使う際は出典の明記と許可取得をお願いします。</p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>個人のインスピレーションのために。原作者の著作権を尊重してください。</p>
+      <nav class="footer-langs" aria-label="言語">
+        <a href="../" hreflang="en" lang="en">English</a> · <a href="../zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="../zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a> · <a href="../ru/" hreflang="ru" lang="ru">Русский</a> · <a href="../ja/" hreflang="ja" lang="ja" aria-current="page">日本語</a> · <a href="../es/" hreflang="es" lang="es">Español</a>
+      </nav>
+    </footer>
+  </div>
+  <script type="module" src="../app.js"></script>
+</body>
+</html>

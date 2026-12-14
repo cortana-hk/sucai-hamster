@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hamster.maxshare.co.uk/sitemap.xml

@@ -1,0 +1,2 @@
+# Google AdSense authorized sellers. Replace pub-XXXXXXXXXXXXXXXX with your publisher ID.
+google.com, pub-5828310664169234, DIRECT, f08c47fec0942fa0

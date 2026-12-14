@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="zh-Hans" dir="ltr" data-lang="zh-hans">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.google.com https://*.gstatic.com; style-src 'self' 'unsafe-inline' https://*.googlesyndication.com; img-src * data: blob:; media-src * blob:; connect-src *; frame-src https://*.googlesyndication.com https://*.doubleclick.net https://googleads.g.doubleclick.net; object-src 'none'; base-uri 'self'" />
+  <title>素材仓鼠 – 小红书图片、视频、文案一键提取保存</title>
+  <meta name="description" content="把小红书链接变成高清原图、无水印视频、文案和评论区文本。无需登录、打开即用，所有解析都在你自己的浏览器里完成。" />
+  <link rel="canonical" href="https://hamster.maxshare.co.uk/zh-hans/" />
+  <link rel="alternate" hreflang="en" href="https://hamster.maxshare.co.uk/" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://hamster.maxshare.co.uk/zh-hans/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://hamster.maxshare.co.uk/zh-hant/" />
+  <link rel="alternate" hreflang="ru" href="https://hamster.maxshare.co.uk/ru/" />
+  <link rel="alternate" hreflang="ja" href="https://hamster.maxshare.co.uk/ja/" />
+  <link rel="alternate" hreflang="es" href="https://hamster.maxshare.co.uk/es/" />
+  <link rel="alternate" hreflang="x-default" href="https://hamster.maxshare.co.uk/" />
+  <meta name="google-adsense-account" content="ca-pub-5828310664169234" />
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5828310664169234" crossorigin="anonymous"></script>
+  <link rel="icon" type="image/png" href="../assets/avatar.png" />
+  <link rel="stylesheet" href="../styles.css" />
+  
+</head>
+<body>
+  <div class="page">
+    <header class="topbar">
+      <a class="brand" href="../">
+        <img class="brand-avatar" src="../assets/avatar.png" alt="素材仓鼠" width="44" height="44" />
+        <span class="brand-name">素材仓鼠</span>
+      </a>
+      <nav class="topnav" aria-label="Navigation">
+        <a href="#how">怎么用</a>
+        <a href="#faq">常见问题</a>
+        <a href="#privacy">隐私与版权</a>
+      </nav>
+      <div class="lang-wrap">
+        <label class="sr-only" for="lang-switcher">语言</label>
+        <select id="lang-switcher" class="lang-select">
+          <option value="../" lang="en">English</option>
+          <option value="../zh-hans/" lang="zh-Hans" selected>简体中文</option>
+          <option value="../zh-hant/" lang="zh-Hant">繁體中文</option>
+          <option value="../ru/" lang="ru">Русский</option>
+          <option value="../ja/" lang="ja">日本語</option>
+          <option value="../es/" lang="es">Español</option>
+        </select>
+      </div>
+    </header>
+
+    <section class="hero">
+      <img class="hero-avatar" src="../assets/avatar.png" alt="" width="88" height="88" />
+      <div>
+        <h1>素材仓鼠</h1>
+        <p>丢进一个小红书链接，把图片、视频、文案和评论一起揣进兜里。</p>
+      </div>
+    </section>
+
+    <main>
+      <section class="card">
+        <form id="parse-form">
+          <label class="field-label" for="url-input">把分享链接贴在这里</label>
+          <textarea id="url-input" rows="3" placeholder="比如 https://www.rednote.com/explore/... 或 https://www.instagram.com/p/..."></textarea>
+          <div class="form-actions">
+            <button type="button" class="btn-ghost" id="paste-btn">从剪贴板粘贴</button>
+            <button type="submit" class="btn-primary" id="parse-btn">开始收素材</button>
+          </div>
+        </form>
+        <p class="status-line" id="form-status" role="status"></p>
+
+      </section>
+
+      <div class="ad-slot" data-slot="top"></div>
+
+      <section id="result-section" class="result-section" hidden aria-live="polite"></section>
+
+      <section class="card" id="history-card" hidden>
+        <div class="section-head">
+          <h2>最近收过的素材</h2>
+          <button type="button" class="btn-ghost btn-sm" id="clear-history">清空</button>
+        </div>
+        <ul class="history-list" id="history-list"></ul>
+      </section>
+
+      <div class="ad-slot" data-slot="bottom"></div>
+
+      <section class="content-section" id="how">
+        <h2>三步，把灵感收进相册</h2>
+        <div class="steps-grid">
+          <article class="info-card">
+            <h3>1. 复制链接</h3>
+            <p>在小红书打开喜欢的笔记，点右下角「分享」，选择「复制链接」。</p>
+          </article>
+          <article class="info-card">
+            <h3>2. 粘贴提取</h3>
+            <p>把链接贴进上面的框里，点「开始收素材」。网页数据会在你的浏览器本地完成解析。</p>
+          </article>
+          <article class="info-card">
+            <h3>3. 挑喜欢的存下来</h3>
+            <p>单张或一键保存高清图、下载视频、复制正文，也可以把评论区整理成文本文件带走。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <h2>不只是存图，更是灵感收集夹</h2>
+        <div class="features-grid">
+          <article class="info-card">
+            <h3>高清原图，不做模糊处理</h3>
+            <p>直接提取原图文件而不是压缩缩略图，做穿搭参考、设计素材都清晰。</p>
+          </article>
+          <article class="info-card">
+            <h3>视频和文案一起拿</h3>
+            <p>视频能看也能存，标题、正文和话题标签一键复制，不用对着屏幕打字。</p>
+          </article>
+          <article class="info-card">
+            <h3>评论区也能整包带走</h3>
+            <p>楼中楼回复和评论晒图一目了然，一键导出 .txt，找选题、看反馈都方便。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section" id="faq">
+        <h2>你可能想问</h2>
+        <div class="faq-list">
+          <article class="faq-item">
+            <h3>这个工具收费吗？</h3>
+            <p>完全免费。网页数据取回后，所有解析和文件生成都自动在你自己的设备上完成。</p>
+          </article>
+          <article class="faq-item">
+            <h3>在手机上怎么把图片和视频存进相册？</h3>
+            <p>点图片上的「保存」或「保存视频」就能直接下载。如果下载大视频太慢，我们会自动在新标签页打开视频，长按画面就能保存。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section privacy-box" id="privacy">
+        <h2>你的隐私，以及原创者的版权</h2>
+        <p>不用注册，也不收集数据：我们不要求登录，不会把你的链接或个人信息存到服务器。「最近收过的素材」只存在你的浏览器里，随时可以一键清空。</p>
+        <p>为灵感而生，不为搬运：你下载的所有素材版权都属于原作者。请把素材仓鼠用在个人学习、灵感板和离线阅读上，二次创作或转载前记得注明出处并取得授权。</p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>为个人灵感而做，请尊重每一位原创作者。</p>
+      <nav class="footer-langs" aria-label="语言">
+        <a href="../" hreflang="en" lang="en">English</a> · <a href="../zh-hans/" hreflang="zh-Hans" lang="zh-Hans" aria-current="page">简体中文</a> · <a href="../zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a> · <a href="../ru/" hreflang="ru" lang="ru">Русский</a> · <a href="../ja/" hreflang="ja" lang="ja">日本語</a> · <a href="../es/" hreflang="es" lang="es">Español</a>
+      </nav>
+    </footer>
+  </div>
+  <script type="module" src="../app.js"></script>
+</body>
+</html>
